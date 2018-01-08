@@ -1,0 +1,9 @@
+Welcome to the Reconfigurable-Arduino-Crypto-FPGA-Shield wiki!
+
+[Project Guidelines](http://web.cecs.pdx.edu/~faustm/capstone/projectdescriptions/2018/b5d25b66-fc23-4280-ae21-96099d287cd5/A%20Reconfigurable%20Arduino%20Crypto%20FPGA%20Shield.pdf)
+
+[Sodium Library](https://download.libsodium.org/)
+
+[Cryptol](https://cryptol.net/)
+
+[SAW](https://saw.galois.com/)
