@@ -7,6 +7,7 @@
 [Arduino Comparing Board Specifications](https://www.arduino.cc/en/Products/Compare)
 
 ### Field-Programmable-Gate-Array:
+[Xilinx FPGA Comparing Specifications](https://www.xilinx.com/support/documentation/selection-guides/7-series-product-selection-guide.pdf)
 
 ### Software Documentation:
 [Sodium Library](https://download.libsodium.org/)
