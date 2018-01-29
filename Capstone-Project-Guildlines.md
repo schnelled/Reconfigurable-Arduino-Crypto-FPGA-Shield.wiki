@@ -10,3 +10,5 @@ Supplied documentation from Dr. Teuscher
 [Written Report Evaluation Form](https://github.com/schnelled/Reconfigurable-Arduino-Crypto-FPGA-Shield/blob/master/Capstone%20Guidelines/WrittenReportEvaluationForm.pdf)
 
 [Team Agreement Template](https://github.com/schnelled/Reconfigurable-Arduino-Crypto-FPGA-Shield/blob/master/Capstone%20Guidelines/team_agreement_template.pdf)
+
+[Weekly PowerPoint Guidelines](https://drive.google.com/drive/my-drive)
