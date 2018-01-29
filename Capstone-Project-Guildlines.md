@@ -11,4 +11,4 @@ Supplied documentation from Dr. Teuscher
 
 [Team Agreement Template](https://github.com/schnelled/Reconfigurable-Arduino-Crypto-FPGA-Shield/blob/master/Capstone%20Guidelines/team_agreement_template.pdf)
 
-[Weekly PowerPoint Guidelines](https://drive.google.com/drive/my-drive)
+[Weekly PowerPoint Guidelines]()
