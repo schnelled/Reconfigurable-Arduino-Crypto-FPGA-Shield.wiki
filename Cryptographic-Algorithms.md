@@ -31,8 +31,8 @@ The Secure Hash Algorithm is part of the [Secure Hash Standard](https://csrc.nis
 **[7]**
 
 ### Biblography
-National Institute of Standards and Technology, “Announcing the ADVANCED ENCRYPTION STANDARD (AES).” Federal Information Processing Standards Publications, 26-Nov-2001.
+National Institute of Standards and Technology, “Announcing the ADVANCED ENCRYPTION STANDARD (AES).” Federal Information Processing Standards Publications, 26-Nov-2001. https://csrc.nist.gov/csrc/media/publications/fips/197/final/documents/fips-197.pdf
 
-D. Selent, “ADVANCED ENCRYPTION STANDARD,” InSight: River Academic Journal, vol. 6, no. Fall 2010, pp. 1–3.
+D. Selent, “ADVANCED ENCRYPTION STANDARD,” InSight: River Academic Journal, vol. 6, no. Fall 2010, pp. 1–3. https://www2.rivier.edu/journal/ROAJ-Fall-2010/J455-Selent-AES.pdf
 
-National Institute of Standards and Technology, “Secure Hash Standard (SHS).” Federal Information Processing Standards Publications, 11-Feb-2011.
+National Institute of Standards and Technology, “Secure Hash Standard (SHS).” Federal Information Processing Standards Publications, 11-Feb-2011. https://csrc.nist.gov/CSRC/media/Publications/fips/180/4/archive/2012-03-06/documents/Draft-FIPS180-4_Feb2011.pdf
