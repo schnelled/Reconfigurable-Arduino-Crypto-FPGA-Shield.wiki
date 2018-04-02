@@ -8,3 +8,17 @@
 
 * [JRE(Java Runtime Enviroment) v1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [FTDI drivers](http://www.ftdichip.com/Drivers/D2XX.htm)
+
+--------------------------------------------------------------------------------------------------------------------------
+**Steps to Loading/Running the "Hello World" bitstream**
+
+**Step 1:** Download the [Papilio Loader GUI 2.8](http://forum.gadgetfactory.net/files/file/10-papilio-loader-gui/).
+
+**Step 2:** Install the Papilio Loader GUI 2.8.
+
+**Step 3:** Download the ["Hello World" bitstream](http://papilio.cc/index.php?n=Papilio.P1QuickstartSketch).
+
+**Step 4:** Double-Click the downloaded "Hello World" bitstream to upload it to the Papilio One 250K.
+
+**Step 5:** Check if the upload was successful by opening serial connection at a 9600 baudrate on the COMM port the Papilio One 250K is connected to. If successful you should see the ASCII library being displayed on the terminal.
+
