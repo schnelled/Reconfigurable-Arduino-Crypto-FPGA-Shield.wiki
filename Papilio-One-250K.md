@@ -22,3 +22,5 @@
 
 **Step 5:** Check if the upload was successful by opening serial connection at a 9600 baudrate on the COMM port the Papilio One 250K is connected to. If successful you should see the ASCII library being displayed on the terminal.
 
+--------------------------------------------------------------------------------------------------------------------------
+[Papilio Xilinx ISE WebPack VHDL Getting Started:](http://papilio.cc/index.php?n=Papilio.GettingStartedISE) This guide shows how to get a simple VHDL disign up and running on the Papilio Hardware.
