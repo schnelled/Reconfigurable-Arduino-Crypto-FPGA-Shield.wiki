@@ -9,9 +9,5 @@
 ### Field-Programmable-Gate-Array:
 [Xilinx FPGA Comparing Specifications](https://www.xilinx.com/support/documentation/selection-guides/7-series-product-selection-guide.pdf)
 
-### Software Documentation:
-[Sodium Library](https://download.libsodium.org/)
-
-[Cryptol](https://cryptol.net/)
-
-[SAW](https://saw.galois.com/)
+### Software Used:
+[Software Page](https://github.com/schnelled/Reconfigurable-Arduino-Crypto-FPGA-Shield/wiki/Software)
